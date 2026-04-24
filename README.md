@@ -1,0 +1,2 @@
+# Valdoria Library
+Welcome to the Valdoria Library. This repository contains a collection of historical books, religious texts, laws, and records vital for understanding the NPC behavior and the history of the Valdoria kingdom over the past 1000 years.
